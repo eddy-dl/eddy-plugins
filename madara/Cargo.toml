@@ -1,0 +1,19 @@
+[package]
+name = "madara-wasm"
+version = "0.1.0"
+edition = "2024"
+license = "GPL-3.0-or-later"
+description = "Eddy's Madara extractor as a WASM plugin (host fetches, the plugin parses)"
+
+[workspace]
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+madara-core = { path = "../madara-core" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[profile.release]
+panic = "abort"

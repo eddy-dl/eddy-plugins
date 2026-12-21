@@ -1,0 +1,5 @@
+# The host functions (eddy_fetch_text/post) are undefined here on
+# purpose: they become this module's imports, satisfied by Eddy's
+# wasmi linker (module "env").
+[build]
+rustflags = ["-C", "link-arg=--allow-undefined"]

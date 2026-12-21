@@ -1,0 +1,22 @@
+{
+  "plugins": [
+    {
+      "id": "madara",
+      "version": 1,
+      "file": "madara.wasm",
+      "sha256": "e98e673c6db056c5c2a04b0a08f0d5bb0d67888c9acb79b4671057df23258b7b"
+    },
+    {
+      "id": "lightnovelwp",
+      "version": 1,
+      "file": "lightnovelwp.wasm",
+      "sha256": "d65918bfa9bd57f3e9a7663e290c34352b63973528217304dcdd7c146ec9a6f1"
+    },
+    {
+      "id": "scribblehub",
+      "version": 1,
+      "file": "scribblehub.wasm",
+      "sha256": "518436911faebf814f8e87a458d1bd7826b1925951ab11f70fca228753ef0c1c"
+    }
+  ]
+}
