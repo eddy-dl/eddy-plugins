@@ -4,19 +4,19 @@
       "id": "madara",
       "version": 1,
       "file": "madara.wasm",
-      "sha256": "e98e673c6db056c5c2a04b0a08f0d5bb0d67888c9acb79b4671057df23258b7b"
+      "sha256": "eb5502e205f295e3f157f0f8fa2a68bde4ff04494adad286a0bfbd66f79cb1fd"
     },
     {
       "id": "lightnovelwp",
       "version": 1,
       "file": "lightnovelwp.wasm",
-      "sha256": "d65918bfa9bd57f3e9a7663e290c34352b63973528217304dcdd7c146ec9a6f1"
+      "sha256": "a6d761d6967866159eb74e5413cbe7a08baba12b8c9aee809f074987f8e61a72"
     },
     {
       "id": "scribblehub",
       "version": 1,
       "file": "scribblehub.wasm",
-      "sha256": "518436911faebf814f8e87a458d1bd7826b1925951ab11f70fca228753ef0c1c"
+      "sha256": "d76d5e975d5a96806e22c3f61b69453438c3a681b903c50037437e489e182801"
     }
   ]
 }
