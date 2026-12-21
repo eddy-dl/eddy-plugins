@@ -1,0 +1,13 @@
+[package]
+name = "eddy-novel-cores"
+version = "0.1.0"
+edition = "2024"
+license = "GPL-3.0-or-later"
+description = "Eddy's novel extractor cores (Madara, LightNovelWP, ScribbleHub), shared by the app and the WASM plugins"
+
+[workspace]
+
+[dependencies]
+madara-core = { path = "madara-core" }
+lightnovelwp-core = { path = "lightnovelwp-core" }
+scribblehub-core = { path = "scribblehub-core" }

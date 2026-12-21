@@ -11,7 +11,7 @@ description = "Eddy's LightNovelWP extractor as a WASM plugin (host fetches, the
 crate-type = ["cdylib"]
 
 [dependencies]
-lightnovelwp-core = { path = "../lightnovelwp-core" }
+eddy-novel-cores = { path = "../" }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 

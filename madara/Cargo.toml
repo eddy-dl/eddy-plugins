@@ -11,7 +11,7 @@ description = "Eddy's Madara extractor as a WASM plugin (host fetches, the plugi
 crate-type = ["cdylib"]
 
 [dependencies]
-madara-core = { path = "../madara-core" }
+eddy-novel-cores = { path = "../" }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 

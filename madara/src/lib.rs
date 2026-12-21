@@ -67,7 +67,7 @@ fn borrowed(bytes: &[u8]) -> (*const u8, usize) {
     (bytes.as_ptr(), bytes.len())
 }
 
-impl madara_core::Fetch for Fetcher {
+impl eddy_novel_cores::madara::Fetch for Fetcher {
     fn text(&self, url: &str) -> Result<String, String> {
         let (ptr, len) = borrowed(url.as_bytes());
         let bytes = unpack(unsafe { eddy_fetch_text(ptr, len) }).ok_or_else(|| format!("couldn't fetch {url}"))?;
@@ -116,7 +116,7 @@ pub extern "C" fn parse_book(ptr: u32, len: u32) -> u64 {
         Ok(input) => input,
         Err(e) => return reply(Err(format!("bad book request: {e}"))),
     };
-    match madara_core::book(&Fetcher, &input.url) {
+    match eddy_novel_cores::madara::book(&Fetcher, &input.url) {
         Ok(book) => reply(serde_json::to_value(book).map_err(|e| e.to_string())),
         Err(e) => reply(Err(e)),
     }
@@ -128,7 +128,7 @@ pub extern "C" fn parse_chapter(ptr: u32, len: u32) -> u64 {
         Ok(input) => input,
         Err(e) => return reply(Err(format!("bad chapter request: {e}"))),
     };
-    match madara_core::parse_chapter_text(&input.html) {
+    match eddy_novel_cores::madara::parse_chapter_text(&input.html) {
         Ok(body) => reply(Ok(serde_json::json!({ "body": body }))),
         Err(e) => reply(Err(e)),
     }
